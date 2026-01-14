@@ -1,0 +1,14 @@
+Sistema de registro: Registro de Admin:
+			*Registro de técnicos (Nombre, Apellido, Cédula, Cargo que ocupa, Fecha de Ingreso)
+			*Visualizar todos los registros hechos por cada técnico
+			*Imprimir en PDF y excel reporte
+			*Imprimir un resumen de todo
+			*Suspender y Eliminar los técnicos
+			*Registrar Departamentos
+			*Generar un reporte (Código del dispositivo, Estado del dispositivo(editable hasta que se marque como listo), tipo de dispositivo, revisión, entrega(editable una vez))
+
+TÉCNICOS:
+	*Generar reporte (Código del dispositivo, Estado del dispositivo(editable hasta que se marque como listo), tipo de dispositivo, revisión, entrega(editable una vez))
+	*Visualizar reporte
+	*Imprimir en PDF y excel
+	*Imprimir resumen general de sus reportes
